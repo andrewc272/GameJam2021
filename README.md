@@ -2,9 +2,9 @@
 
 ## Demo
 
-[View Demo]()
+[View Demo](https://youtu.be/LQVuhxjb94Q)
 
-image
+![image](image.png)
 
 ## Technologies
 
@@ -20,6 +20,6 @@ image
 
 1. Requirements: Java
 1. Clone this repo
-1. Compile: 'javac Runner.java'
-1. Run: 'java Runner'
+1. Compile: `javac Runner.java`
+1. Run: `java Runner`
  
